@@ -1,0 +1,33 @@
+{
+  "devices": {
+    "flat": {
+      "width": 100,
+      "height": 80,
+      "orientation": "normal",
+      "bad": [
+        90,
+        0,
+        100,
+        80
+      ]
+    },
+    "loan": {
+      "width": 60,
+      "height": 80,
+      "orientation": "cw90",
+      "bad": null
+    }
+  },
+  "pages": {
+    "A": {
+      "contents": "chapter-1"
+    },
+    "B": {
+      "contents": "example-2"
+    },
+    "C": {
+      "contents": "practice"
+    }
+  },
+  "pressure_min": 2
+}
